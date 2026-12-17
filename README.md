@@ -14,7 +14,7 @@ Through ORAU, I supported EPA scientific data workflows involving Python data tr
 | [Survival analysis](https://github.com/csmurray-work/Projects) | Analysis of the public Veterans’ Administration lung cancer dataset, with methods and source notes in the repository. |
 | [SAS 9.4 clinical reporting practice](https://github.com/csmurray-work/sas-clinical-trials) | Practice with reporting logic on fictional inputs. It does not represent clinical-trial employment or a completed SAS 9.4 validation. |
 
-The linked repositories distinguish source research, public data analysis, and AI-assisted educational examples. Synthetic inputs and test fixtures are not research data. The portfolio does not redistribute restricted academic or employer files.
+The linked repositories distinguish source research, public data analysis, and AI-assisted educational examples. Synthetic inputs and test fixtures are not research data. Original collaborative research files are not part of the standalone demonstrations; check each repository’s source notes before reusing material.
 
 ## SAS certifications
 
