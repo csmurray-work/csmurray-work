@@ -10,6 +10,7 @@ Through ORAU, I supported EPA scientific data workflows involving Python data tr
 | --- | --- |
 | [SAS 9.4 clinical reporting practice](https://github.com/csmurray-work/sas-clinical-trials) | Participant disposition, endpoint selection and safety reporting on fictional records, plus a public survival study with Python reference checks. SAS execution is pending. |
 | [Survival analysis](https://github.com/csmurray-work/Projects) | Analysis of the public Veterans’ Administration lung cancer dataset, with methods and source notes in the repository. |
+| [Pharmacokinetic model audit](https://github.com/csmurray-work/pk-model-audit) | I traced ten plotting calls from my graduate archive to their inputs and found a disagreement between the scenario annotations and the legends. |
 | [Parkinson’s disease thesis companion](https://github.com/csmurray-work/parkinsons-thesis) | Research context and the distinction between documented thesis work and later examples. |
 | [PD-WPPINA](https://github.com/csmurray-work/PD-WPPINA) | Protein association filtering and disease-map coverage. The public demonstration is separate from the original collaborative research. |
 | [Compartmental transport](https://github.com/csmurray-work/compartment-model-demo) | An educational transport model with numerical checks, separate from the thesis implementation and data. |
