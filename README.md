@@ -9,20 +9,20 @@ Through ORAU, I supported EPA scientific data workflows with Python, chemical id
 | Project | What I analyzed |
 |---|---|
 | [Survival analysis](https://github.com/csmurray-work/Projects) | I used Kaplan–Meier curves and risk tables to interpret outcomes for 137 participants in a public lung cancer trial. |
-| [SAS 9.4 programming](https://github.com/csmurray-work/sas-clinical-trials) | I practiced disposition, visit selection and safety reporting on fictional records. My survival analysis includes Python reference checks. SAS execution is pending. |
+| [SAS 9.4 programming](https://github.com/csmurray-work/sas-clinical-trials) | I reconciled aggregate safety and endpoint counts from NCT03095651 and prepared a survival analysis for a second study. Python checks passed. SAS execution is pending. |
 
 ## Parkinson’s disease research
 
 I worked with [Chris Denaro](https://github.com/chrisDev-2B) on Parkinson’s disease modeling and PD-WPPINA at Rutgers. I mapped protein identifiers, retrieved association scores and built interactive tables to explore biological processes.
 
-- [Master’s thesis](https://github.com/csmurray-work/parkinsons-thesis) — I studied protein clearance and compartmental transport. The repository includes a reproducible check of a public PD network input.
-- [PD-WPPINA](https://github.com/csmurray-work/PD-WPPINA) — I use Python and SQL to show how a confidence cutoff can change both the number and percentage of proteins matched to a disease map.
+- [Master’s thesis](https://github.com/csmurray-work/parkinsons-thesis) — I studied protein clearance and compartmental transport. I report the GBA settings from Figures 3.6 and 3.7 and the transfer parameters from Table 3.1.
+- [PD-WPPINA](https://github.com/csmurray-work/PD-WPPINA) — I use Python and SQL to compare protein and compartment coverage from thesis Tables 4.2 and 4.3.
 
 ## Modeling and quality checks
 
-[Compartmental transport in Python and R](https://github.com/csmurray-work/compartment-model-demo) · [PK plot audit](https://github.com/csmurray-work/pk-model-audit) · [Glucose and insulin feedback](https://github.com/csmurray-work/glucose-insulin-model)
+[Compartmental transport in Python and R](https://github.com/csmurray-work/compartment-model-demo) · [PK parameter audit](https://github.com/csmurray-work/pk-model-audit) · [Diabetes trial endpoints](https://github.com/csmurray-work/glucose-insulin-model)
 
-I distinguish collaborative research, cited public datasets and AI-assisted teaching examples in the project documentation.
+I link to the reported data behind each analysis and distinguish thesis model parameters from observed clinical outcomes.
 
 ## SAS certifications
 
