@@ -15,8 +15,7 @@ Through ORAU, I supported EPA scientific data workflows with Python, chemical id
 
 I worked with [Chris Denaro](https://github.com/chrisDev-2B) on Parkinson’s disease modeling and PD-WPPINA at Rutgers. I mapped protein identifiers, retrieved association scores and built interactive tables to explore biological processes.
 
-- [Master’s thesis](https://github.com/csmurray-work/parkinsons-thesis) — I studied protein clearance and compartmental transport. I report the GBA settings from Figures 3.6 and 3.7 and the transfer parameters from Table 3.1.
-- [PD-WPPINA](https://github.com/csmurray-work/PD-WPPINA) — I use Python and SQL to compare protein and compartment coverage from thesis Tables 4.2 and 4.3.
+My master’s thesis, *Integrative Modeling of Macroscopic and Microscopic Pathophysiology in Parkinson’s Disease* (Rutgers, 2024, ProQuest 31241976), connects intracellular protein clearance with transport between brain, cerebrospinal fluid, blood and peripheral tissues.
 
 ## Modeling and quality checks
 
