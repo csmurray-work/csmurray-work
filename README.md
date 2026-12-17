@@ -1,37 +1,28 @@
 # Christopher Murray
 
-I’m transitioning from computational biology into **biostatistics and clinical trial programming**. I have an M.S. in Computational & Integrative Biology and a background in biomathematics. My graduate research focused on Parkinson’s disease.
+Computational biology and biomathematics background, with interests in biostatistics, clinical research, and data analysis. My work includes biological modeling, statistical programming, and reproducible analysis.
 
-I’m interested in the decisions behind a study table. Who belongs in the denominator? Which visit counts when a participant misses the target date? What does a median leave out?
+## Selected work
 
-## Clinical trial projects
+| Area | Repository | Focus |
+| --- | --- | --- |
+| Clinical programming | [SAS clinical trials](https://github.com/csmurray-work/sas-clinical-trials) | Disposition, endpoints, and safety summaries using fictional study data |
+| Biostatistics | [Survival analysis](https://github.com/csmurray-work/Projects) | Kaplan–Meier estimation and censored outcomes |
+| Graduate research | [Parkinson's disease thesis](https://github.com/csmurray-work/parkinsons-thesis) | Research context and modeling demonstrations |
+| Bioinformatics | [Protein network analysis](https://github.com/csmurray-work/PD-WPPINA) | Network coverage and identifier mapping |
+| Mathematical modeling | [Compartment model](https://github.com/csmurray-work/compartment-model-demo) | Transport, elimination, and sampling |
+| Systems biology | [Glucose–insulin model](https://github.com/csmurray-work/glucose-insulin-model) | Dynamic feedback and sampling |
+| Time series | [Stock time series](https://github.com/csmurray-work/stock-time-series) | Historical forecasting benchmarks |
 
-### [SAS 9.4 · From participant disposition to safety reporting](https://github.com/csmurray-work/sas-clinical-trials)
+## Background
 
-In a fictional study, nine participants in one arm completed follow-up and nine had a usable endpoint. Checking IDs showed that they were different groups. I used that discrepancy to practice visit selection, missing-data sensitivity analysis and counting participants with recurring events.
+- M.S. in Computational & Integrative Biology; B.S. in Biomathematics.
+- SAS Certified Specialist: Base Programming Using SAS 9.4.
+- SAS Certified Associate: Programming Fundamentals Using SAS 9.4.
+- Tools used across projects include Python, SAS, R, and SQL.
 
-[Review the three tables and checks](https://github.com/csmurray-work/sas-clinical-trials/blob/main/METHODS.md) · Python reference results verified, SAS execution pending.
+Each repository documents its own data sources, assumptions, limitations, and reproducibility steps. Educational and synthetic examples are identified as such; they should not be interpreted as clinical findings.
 
-### [Survival analysis · A historical lung cancer trial](https://github.com/csmurray-work/Projects)
+## Connect
 
-I compared Kaplan–Meier estimates for 137 participants in a public randomized trial dataset. The median survival times differed by 51 days, but the curves changed order. I included the numbers at risk to show how few observations support later estimates.
-
-[![Survival curves with a risk table](https://raw.githubusercontent.com/csmurray-work/Projects/main/survival.svg)](https://github.com/csmurray-work/Projects)
-
-## SAS certifications
-
-- SAS Certified Specialist: Base Programming Using SAS 9.4
-- SAS Certified Associate: Programming Fundamentals Using SAS 9.4
-
-## Research and modeling
-
-| Project | Question | Tools |
-|---|---|---|
-| [Parkinson’s disease thesis companion](https://github.com/csmurray-work/parkinsons-thesis) | How does missing a peak affect the reconstructed response? | Python |
-| [Protein network coverage](https://github.com/csmurray-work/PD-WPPINA/blob/main/CUTOFF_AUDIT.md) | When does a higher percentage hide a smaller denominator? | Python, SQL |
-| [Compartmental transport](https://github.com/csmurray-work/compartment-model-demo) | How much does sample timing affect the area under a curve? | Python, R |
-| [Glucose and insulin feedback](https://github.com/csmurray-work/glucose-insulin-model) | What happens if the 30-minute observation is missed? | Python |
-
-The modeling examples use synthetic data and are separate from my graduate research.
-
-[LinkedIn](https://www.linkedin.com/in/christophersmurray/) · [Tableau](https://public.tableau.com/app/profile/christopher.s.murray/vizzes) · [Kaggle](https://www.kaggle.com/chrismurraybiomath) · [Credly](https://www.credly.com/users/christophermurray)
+[LinkedIn](https://www.linkedin.com/in/christophersmurray/) · [Credly](https://www.credly.com/users/christophermurray) · [Tableau](https://public.tableau.com/app/profile/christopher.s.murray/vizzes) · [Kaggle](https://www.kaggle.com/chrismurraybiomath)
