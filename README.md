@@ -1,19 +1,23 @@
 # Christopher Murray
 
-I'm a computational biologist with a background in biomathematics, statistical programming, and research that brings biology and mathematics together. I earned my M.S. in Computational & Integrative Biology at Rutgers, and I'm interested in opportunities where I can work with scientific data, understand complex systems, and contribute to a collaborative team.
+I’m a computational biologist interested in how drugs move through the body and how researchers measure treatment outcomes. I earned my M.S. in Computational & Integrative Biology at Rutgers University–Camden.
 
-Through ORAU, I supported EPA scientific data workflows using Python, chemical identifier matching, quality checks, and user acceptance testing.
+[LinkedIn](https://www.linkedin.com/in/christophersmurray/) · [Tableau](https://public.tableau.com/app/profile/christopher.s.murray/vizzes) · [Kaggle](https://www.kaggle.com/chrismurraybiomath) · [SAS credentials](https://www.credly.com/users/christophermurray)
 
-## Research and projects
+## Selected projects
 
-**Parkinson's disease modeling.** For my master's thesis, I explored how intracellular protein clearance relates to drug movement between the brain, CSF, blood, and peripheral tissues. I worked with [Chris Denaro](https://github.com/chrisDev-2B) on Parkinson's disease modeling and protein-network analysis, including STRING identifier mapping and interactive biological data exploration. You can read the broader [thesis research](https://github.com/csmurray-work/parkinsons-thesis), [protein-network work](https://github.com/csmurray-work/PD-WPPINA), and [compartmental PK reconstruction](https://github.com/csmurray-work/compartment-model-demo). The research repositories are private while I organize and validate the original material.
+| Project | What I investigated |
+| --- | --- |
+| [Parkinson’s disease modeling](https://github.com/csmurray-work/compartment-model-demo) | I reconstructed my four-compartment Python model to explore how changes in drug transport affect simulated exposure in the brain, cerebrospinal fluid, blood and peripheral tissues. |
+| [Clinical trial reporting](https://github.com/csmurray-work/sas-clinical-trials) | Why did a diabetes study report 33 participants for safety and 32 for its Day 12 endpoint? I traced the difference to one study arm and wrote SAS programs to check the published counts. |
+| [Survival analysis](https://github.com/csmurray-work/Projects/tree/main/clinical/survival) | Two treatment groups had median survival times of 103 and 52 days. I used Python to examine where their Kaplan–Meier curves crossed and how many participants remained at risk. |
 
-**Clinical and statistical programming.** I've been exploring how public clinical-study data can be analyzed and checked across Python and SAS. My [survival analysis](https://github.com/csmurray-work/Projects) examines the Veterans' Administration lung cancer study, and my [SAS clinical-trials work](https://github.com/csmurray-work/sas-clinical-trials) compares reported study populations and endpoints. The Python checks have been run; native SAS execution remains to be verified.
+[More projects and coursework](https://github.com/csmurray-work/Projects)
 
-**Other computational work.** I've also explored [diabetes study endpoints](https://github.com/csmurray-work/sas-clinical-trials/tree/main/studies/NCT03095651) and [historical financial time series](https://github.com/csmurray-work/Projects/tree/main/coursework/stock-time-series). I keep these separate from the Parkinson's research because they answer different questions.
+## Research and experience
 
-## Certifications and links
+My master’s research grew out of a question about Parkinson’s disease. How might drug delivery to the brain connect with the way cells clear proteins? I worked with [Chris Denaro](https://github.com/chrisDev-2B) on protein interactions and biochemical networks. Logan Reed’s work on the related `metabolicpd` package is credited in the [research notes](https://github.com/csmurray-work/compartment-model-demo#research-background-and-collaboration).
 
-I hold SAS Certified Associate: Programming Fundamentals Using SAS 9.4 and SAS Certified Specialist: Base Programming Using SAS 9.4.
+Through ORAU, I supported EPA scientists by matching chemical identifiers in Python, checking data quality and helping test whether software met users’ needs.
 
-[LinkedIn](https://www.linkedin.com/in/christophersmurray/) · [Tableau](https://public.tableau.com/app/profile/christopher.s.murray/vizzes) · [Kaggle](https://www.kaggle.com/chrismurraybiomath) · [Credly](https://www.credly.com/users/christophermurray)
+I’m certified in SAS 9.4 programming at the Associate and Specialist levels. I’m especially interested in working with teams that bring computational modeling and clinical data analysis together.
