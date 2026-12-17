@@ -32,6 +32,6 @@ I compared Kaplan–Meier estimates for 137 participants in a public randomized 
 | [Compartmental transport](https://github.com/csmurray-work/compartment-model-demo) | How much does sample timing affect the area under a curve? | Python, R |
 | [Glucose and insulin feedback](https://github.com/csmurray-work/glucose-insulin-model) | What happens if the 30-minute observation is missed? | Python |
 
-The modeling examples use synthetic data. The portfolio includes AI-assisted programming exercises alongside my graduate research background.
+The modeling examples use synthetic data and are separate from my graduate research.
 
 [LinkedIn](https://www.linkedin.com/in/christophersmurray/) · [Tableau](https://public.tableau.com/app/profile/christopher.s.murray/vizzes) · [Kaggle](https://www.kaggle.com/chrismurraybiomath) · [Credly](https://www.credly.com/users/christophermurray)
