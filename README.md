@@ -10,7 +10,7 @@ Through ORAU, I supported EPA scientific data workflows using Python, chemical i
 
 **Clinical and statistical programming.** I've been exploring how public clinical-study data can be analyzed and checked across Python and SAS. My [survival analysis](https://github.com/csmurray-work/Projects) examines the Veterans' Administration lung cancer study, and my [SAS clinical-trials work](https://github.com/csmurray-work/sas-clinical-trials) compares reported study populations and endpoints. The Python checks have been run; native SAS execution remains to be verified.
 
-**Other computational work.** I've also explored [diabetes study endpoints](https://github.com/csmurray-work/glucose-insulin-model) and [historical financial time series](https://github.com/csmurray-work/stock-time-series). I keep these separate from the Parkinson's research because they answer different questions.
+**Other computational work.** I've also explored [diabetes study endpoints](https://github.com/csmurray-work/sas-clinical-trials/tree/main/studies/NCT03095651) and [historical financial time series](https://github.com/csmurray-work/Projects/tree/main/coursework/stock-time-series). I keep these separate from the Parkinson's research because they answer different questions.
 
 ## Certifications and links
 
