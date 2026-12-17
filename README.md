@@ -1,29 +1,28 @@
 # Christopher Murray
 
-I’m a computational biologist in Wilmington, North Carolina, working toward a career in **biostatistics and clinical trial programming**. I’m interested in how decisions about study populations, missing visits and follow-up affect the results people see in a report.
+I’m a computational biologist in Wilmington, North Carolina, pursuing roles in **biostatistics and clinical trial programming**. I earned my M.S. in Computational & Integrative Biology at Rutgers, with a background in biomathematics and graduate training in statistics.
 
-I earned my M.S. in Computational & Integrative Biology at Rutgers, where I studied Parkinson’s disease. My background includes biomathematics and graduate training in statistics. Through ORAU, I supported EPA scientific data workflows with Python, chemical identifier matching, data quality checks and user acceptance testing.
+Through ORAU, I supported EPA scientific data workflows with Python, chemical identifier matching, quality checks and user acceptance testing.
 
 ## Clinical research and statistical programming
 
-**[Survival analysis in Python](https://github.com/csmurray-work/Projects)**  
-I analyzed a public lung cancer trial with 137 participants. I used Kaplan–Meier curves and risk tables to investigate why the difference between two medians tells only part of the story.
-
-**[Clinical trial programming in SAS 9.4](https://github.com/csmurray-work/sas-clinical-trials)**  
-I wrote practice programs for participant disposition, endpoint selection and safety reporting. I also prepared a SAS comparison for the public survival analysis. The Python reference checks pass. SAS execution and log review are pending.
-
-## Graduate research and modeling
-
-My [master’s thesis companion](https://github.com/csmurray-work/parkinsons-thesis) explains how I approached Parkinson’s disease across biological scales. In the collaborative protein network work, I mapped identifiers, looked up association scores and built interactive tables.
-
-| Question | Project |
+| Project | What I analyzed |
 |---|---|
-| What happens to pathway coverage when I change the confidence cutoff? | [Protein networks in Python and SQL](https://github.com/csmurray-work/PD-WPPINA) |
-| How does the sampling schedule affect an area estimate? | [Compartmental transport in Python and R](https://github.com/csmurray-work/compartment-model-demo) |
-| Can I trace a figure label back to a model input? | [PK plot audit](https://github.com/csmurray-work/pk-model-audit) |
-| What happens when an observation near a peak is missing? | [Glucose and insulin feedback](https://github.com/csmurray-work/glucose-insulin-model) |
+| [Survival analysis](https://github.com/csmurray-work/Projects) | I used Kaplan–Meier curves and risk tables to interpret outcomes for 137 participants in a public lung cancer trial. |
+| [SAS 9.4 programming](https://github.com/csmurray-work/sas-clinical-trials) | I practiced disposition, visit selection and safety reporting on fictional records. My survival analysis includes Python reference checks. SAS execution is pending. |
 
-I use cited public data for empirical analyses and clearly labeled, AI-assisted examples for software practice.
+## Parkinson’s disease research
+
+I worked with [Chris Denaro](https://github.com/chrisDev-2B) on Parkinson’s disease modeling and PD-WPPINA at Rutgers. I mapped protein identifiers, retrieved association scores and built interactive tables to explore biological processes.
+
+- [Master’s thesis](https://github.com/csmurray-work/parkinsons-thesis) — I studied protein clearance and compartmental transport. The repository includes a reproducible check of a public PD network input.
+- [PD-WPPINA](https://github.com/csmurray-work/PD-WPPINA) — I use Python and SQL to show how a confidence cutoff can change both the number and percentage of proteins matched to a disease map.
+
+## Modeling and quality checks
+
+[Compartmental transport in Python and R](https://github.com/csmurray-work/compartment-model-demo) · [PK plot audit](https://github.com/csmurray-work/pk-model-audit) · [Glucose and insulin feedback](https://github.com/csmurray-work/glucose-insulin-model)
+
+I distinguish collaborative research, cited public datasets and AI-assisted teaching examples in the project documentation.
 
 ## SAS certifications
 
