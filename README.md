@@ -14,17 +14,19 @@ I brought the two fields together through bioinformatics and mathematical biolog
 
 ## SAS certifications
 
-- **SAS Certified Specialist** — Base Programming Using SAS 9.4
-- **SAS Certified Associate** — Programming Fundamentals Using SAS 9.4
+| SAS 9.4 credential | How I applied it |
+| --- | --- |
+| **SAS Certified Specialist** — Base Programming Using SAS 9.4 | [I traced a randomized participant with no dose and checked 1,044 synthetic lab records.](https://github.com/csmurray-work/sas-clinical-trials/tree/main/studies/ABC-123/) |
+| **SAS Certified Associate** — Programming Fundamentals Using SAS 9.4 | [I reconciled safety and endpoint counts across eight study arms.](https://github.com/csmurray-work/sas-clinical-trials/blob/main/01_disposition.sas) |
 
-[View my credentials on Credly](https://www.credly.com/users/christophermurray)
+[My Credly profile](https://www.credly.com/users/christophermurray) · [All four SAS studies](https://github.com/csmurray-work/sas-clinical-trials/)
 
 ## Selected projects
 
 | Project | What I investigated |
 | --- | --- |
 | [Parkinson’s disease modeling](https://github.com/csmurray-work/compartment-model-demo) | I reconstructed my four-compartment Python model to explore how changes in drug transport affect simulated exposure in the brain, cerebrospinal fluid, blood and peripheral tissues. |
-| [Synthetic motor-score trial](https://github.com/csmurray-work/sas-clinical-trials/tree/main/studies/SYN-MOTOR-001/) | I joined trial records in SAS and used SAS and Python to determine why 93 of 120 participants contributed a Week 12 score and to count people with repeated adverse events only once. |
+| [Synthetic motor-score trial](https://github.com/csmurray-work/sas-clinical-trials/tree/main/studies/SYN-MOTOR-001/) | I used SAS and Python to check which 93 of 120 participants contributed a Week 12 score and count each person only once in the safety summary. |
 | [Clinical trial reporting](https://github.com/csmurray-work/sas-clinical-trials) | Why did a diabetes study report 33 participants for safety and 32 for its Day 12 endpoint? I [checked participant counts by study arm in SAS](https://github.com/csmurray-work/sas-clinical-trials/blob/main/01_disposition.sas) and traced the difference to one arm. |
 | [Survival analysis](https://github.com/csmurray-work/Projects/tree/main/clinical/survival) | Two treatment groups had median survival times of 103 and 52 days. I used Python to examine where their Kaplan–Meier curves crossed and how many participants remained at risk. |
 
