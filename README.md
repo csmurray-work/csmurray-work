@@ -8,18 +8,13 @@ I use SAS and Python to trace who contributes to an endpoint, examine missing ou
 
 ## Academic experience
 
-### Undergraduate coursework
+### Coursework
 
-- **Mathematics and statistics** — Differential equations, partial differential equations, linear algebra, multivariable calculus, probability theory and mathematical statistics
+- **Mathematics and statistics** — Differential equations, partial differential equations, linear algebra, multivariable calculus, probability theory, mathematical statistics, applied probability
 - **Biology and medicine** — Genetics, molecular genetics, cell biology, neuroscience, immunology and systems physiology
-- **Bioinformatics and data science** — Quantitative biology and bioinformatics, genomes and Data 101
-- **Mathematical biology** — Dynamic models in biology, discrete and probabilistic models in biology
-- **Chemistry and laboratory studies** — Biology research lab, genetics laboratory and general chemistry
-
-### Graduate coursework
-
-- **Statistics and computing** — Statistical methods for data science, applied probability, data visualization and computer science
-- **Integrative biology** — Biomathematics, biophysics, integrative biology and laboratory rotations
+- **Bioinformatics and data science** — Quantitative biology and bioinformatics, Genomes, Data 101, Statistical methods for data science, and data visualization and computer science
+- **Computational Biology** — Dynamic models in biology, discrete and probabilistic models in biology, Biomathematics, biophysics, integrative biology and laboratory rotations
+- **Laboratory studies** — Biology, Genetics, and general chemistry laboratory rotations
 
 ### Technical skills
 
@@ -48,7 +43,7 @@ I use SAS and Python to trace who contributes to an endpoint, examine missing ou
 
 My master’s thesis, *Integrative Modeling of Macroscopic and Microscopic Pathophysiology in Parkinson’s Disease*, explored how to connect drug transport across tissues with the way cells clear misfolded alpha-synuclein.
 
-I used differential equations to describe how a drug enters, moves between and leaves four compartments. On the cellular side, I studied how proteins involved in Parkinson’s disease interact with the pathways that break down damaged proteins. The link I wanted to investigate was whether a simulated change in brain exposure could help explain a change in protein clearance.
+I used differential equations to describe how a drug enters, moves between, and leaves four compartments. On the cellular side, I studied how Parkinson’s-related proteins interact with pathways that break down damaged proteins. I wanted to investigate whether a simulated change in brain exposure could help explain a change in protein clearance.
 
 I worked with [Chris Denaro](https://github.com/chrisDev-2B) on protein interactions and biochemical networks. The related `metabolicpd` package credits Logan Reed.
 
