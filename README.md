@@ -1,5 +1,11 @@
 # Christopher Murray
 
+I’m a computational biologist working toward a career in **biostatistics and clinical trial programming**. At Rutgers, I studied how a drug moves between the blood and the brain in a model of Parkinson’s disease. That work drew me to a question I now explore with clinical data. How much can we learn about a treatment from the measurements a study collects?
+
+I use SAS and Python to trace who contributes to an endpoint, examine missing outcomes and compare survival across treatment groups. I’m especially interested in working with statisticians and clinical researchers in pharmaceuticals and biotechnology.
+
+[LinkedIn](https://www.linkedin.com/in/christophersmurray/) · [Tableau](https://public.tableau.com/app/profile/christopher.s.murray/vizzes) · [Kaggle](https://www.kaggle.com/chrismurraybiomath)
+
 **SAS certifications**
 
 - **SAS Certified Specialist** — Base Programming Using SAS 9.4
@@ -8,12 +14,6 @@
 [View my credentials on Credly](https://www.credly.com/users/christophermurray)
 
 ---
-
-I’m a computational biologist working toward a career in **biostatistics and clinical trial programming**. At Rutgers, I studied how a drug moves between the blood and the brain in a model of Parkinson’s disease. That work drew me to a question I now explore with clinical data. How much can we learn about a treatment from the measurements a study collects?
-
-I use SAS and Python to trace who contributes to an endpoint, examine missing outcomes and compare survival across treatment groups. I’m especially interested in working with statisticians and clinical researchers in pharmaceuticals and biotechnology.
-
-[LinkedIn](https://www.linkedin.com/in/christophersmurray/) · [Tableau](https://public.tableau.com/app/profile/christopher.s.murray/vizzes) · [Kaggle](https://www.kaggle.com/chrismurraybiomath)
 
 ## Academic experience
 
