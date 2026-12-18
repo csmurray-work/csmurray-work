@@ -21,9 +21,9 @@ I use SAS and Python to trace who contributes to an endpoint, examine missing ou
 
 - **Mathematics and statistics** — Differential equations, partial differential equations, linear algebra, multivariable calculus, probability theory, mathematical statistics, applied probability
 - **Biology and medicine** — Genetics, molecular genetics, cell biology, neuroscience, immunology and systems physiology
-- **Bioinformatics and data science** — Quantitative biology and bioinformatics, Genomes, Data 101, Statistical methods for data science, and data visualization and computer science
-- **Computational Biology** — Dynamic models in biology, discrete and probabilistic models in biology, Biomathematics, biophysics, integrative biology and laboratory rotations
-- **Laboratory studies** — Biology, Genetics, and general chemistry laboratory rotations
+- **Bioinformatics and data science** — Quantitative biology and bioinformatics, Genomes, Data 101, statistical methods for data science, and data visualization and computer science
+- **Computational Biology** — Dynamic models in biology, discrete and probabilistic models in biology, biomathematics, biophysics, integrative biology and laboratory rotations
+- **Laboratory studies** — Biology, chemistry, and genetics Laboratory rotations
 
 ### Technical skills
 
