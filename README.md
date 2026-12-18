@@ -1,5 +1,14 @@
 # Christopher Murray
 
+**SAS certifications**
+
+- **SAS Certified Specialist** — Base Programming Using SAS 9.4
+- **SAS Certified Associate** — Programming Fundamentals Using SAS 9.4
+
+[View my credentials on Credly](https://www.credly.com/users/christophermurray)
+
+---
+
 I’m a computational biologist working toward a career in **biostatistics and clinical trial programming**. At Rutgers, I studied how a drug moves between the blood and the brain in a model of Parkinson’s disease. That work drew me to a question I now explore with clinical data. How much can we learn about a treatment from the measurements a study collects?
 
 I use SAS and Python to trace who contributes to an endpoint, examine missing outcomes and compare survival across treatment groups. I’m especially interested in working with statisticians and clinical researchers in pharmaceuticals and biotechnology.
@@ -41,22 +50,18 @@ I use SAS and Python to trace who contributes to an endpoint, examine missing ou
 
 ### Parkinson’s disease modeling · Rutgers University–Camden
 
-My master’s thesis, *Integrative Modeling of Macroscopic and Microscopic Pathophysiology in Parkinson’s Disease*, explored how to connect drug transport across tissues with the way cells clear misfolded alpha-synuclein.
+For my master’s thesis, *Integrative Modeling of Macroscopic and Microscopic Pathophysiology in Parkinson’s Disease*, I studied how molecular changes in genetic forms of Parkinson’s disease might contribute to disease progression and where treatments could intervene.
 
-I used differential equations to describe how a drug enters, moves between, and leaves four compartments. On the cellular side, I studied how Parkinson’s-related proteins interact with pathways that break down damaged proteins. I wanted to investigate whether a simulated change in brain exposure could help explain a change in protein clearance.
+I reviewed clinical trial data alongside research on genes, proteins and pathways linked to Parkinson’s disease. That review guided the development of a **quantitative systems pharmacology (QSP) model** connecting drug transport across tissues with biochemical processes inside cells.
+
+- **Metabolite dynamics** — I helped develop a computational tool to simulate how metabolite concentrations change over time. The goal was to explore how disruptions in biochemical pathways might contribute to disease progression.
+- **Protein interactions** — I helped design a tool to analyze protein interactions in the University of Luxembourg’s **Parkinson’s Disease Map**. We used it to identify which proteins appear in specific cellular compartments and examine their roles in disease-related pathways.
 
 I worked with [Chris Denaro](https://github.com/chrisDev-2B) on protein interactions and biochemical networks. The related `metabolicpd` package credits Logan Reed.
 
 ### Environmental data quality · ORAU and EPA
 
 Through ORAU, I supported EPA scientists who needed to match chemical identifiers across records. I used Python to check the matches and identify data quality issues. I also helped test whether the software met scientists’ needs. I bring the same approach to clinical reporting by checking how individual records contribute to a summary before interpreting the result.
-
-## SAS certifications
-
-- **SAS Certified Specialist** — Base Programming Using SAS 9.4
-- **SAS Certified Associate** — Programming Fundamentals Using SAS 9.4
-
-[View my credentials on Credly](https://www.credly.com/users/christophermurray)
 
 ## Interests
 
