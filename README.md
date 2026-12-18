@@ -8,13 +8,23 @@ I use SAS and Python to trace who contributes to an endpoint, examine missing ou
 
 ## Academic experience
 
-### Coursework and studies
+### Undergraduate coursework
 
-As an undergraduate at Rutgers–New Brunswick, I paired general biology and chemistry labs with calculus through multivariable calculus. I also took introductory computer science and Python courses, which gave me a way to explore the models I was studying in biomathematics.
+- **Mathematics and statistics** — Differential equations, partial differential equations, linear algebra, multivariable calculus, probability theory and mathematical statistics
+- **Biology and medicine** — Genetics, molecular genetics, cell biology, neuroscience, immunology and systems physiology
+- **Bioinformatics and data science** — Quantitative biology and bioinformatics, genomes and Data 101
+- **Mathematical biology** — Dynamic models in biology, discrete and probabilistic models in biology
+- **Chemistry and laboratory studies** — Biology research lab, genetics laboratory and general chemistry
 
-- **Mathematics and statistics** — Differential equations, linear algebra, applied probability and mathematical statistics gave me tools to describe change over time and quantify uncertainty.
-- **Biology and medicine** — Genetics, molecular genetics, cell biology, immunology, neuroscience and systems physiology helped me connect changes inside cells to effects across tissues.
-- **Computational biology** — In bioinformatics and systems biology, I studied genomes and biological networks. Courses in dynamic and probabilistic models in biology taught me to ask when a model needs to account for chance.
+### Graduate coursework
+
+- **Statistics and computing** — Statistical methods for data science, applied probability, data visualization and computer science
+- **Integrative biology** — Biomathematics, biophysics, integrative biology and laboratory rotations
+
+### Technical skills
+
+- **Programming** — Python, R, SQL, SAS 9.4 and MATLAB
+- **Data analysis and visualization** — pandas, NumPy, SciPy, dplyr, ggplot2, Tableau and Power BI
 
 ### Degrees
 
