@@ -10,9 +10,11 @@ I use SAS and Python to trace who contributes to an endpoint, examine missing ou
 
 ### Coursework and studies
 
+As an undergraduate at Rutgers–New Brunswick, I paired general biology and chemistry labs with calculus through multivariable calculus. I also took introductory computer science and Python courses, which gave me a way to explore the models I was studying in biomathematics.
+
 - **Mathematics and statistics** — Differential equations, linear algebra, applied probability and mathematical statistics gave me tools to describe change over time and quantify uncertainty.
-- **Biology and medicine** — Molecular genetics, immunology, neuroscience and systems physiology helped me connect changes inside cells to effects across tissues.
-- **Computational biology** — In bioinformatics, systems biology and mathematical modeling courses, I studied biological networks and compared deterministic and probabilistic models.
+- **Biology and medicine** — Genetics, molecular genetics, cell biology, immunology, neuroscience and systems physiology helped me connect changes inside cells to effects across tissues.
+- **Computational biology** — In bioinformatics and systems biology, I studied genomes and biological networks. Courses in dynamic and probabilistic models in biology taught me to ask when a model needs to account for chance.
 
 ### Degrees
 
@@ -53,6 +55,8 @@ Through ORAU, I supported EPA scientists who needed to match chemical identifier
 
 ## Interests
 
-I enjoy using mathematics and statistics to explore questions in biology, genetics, pathology and medicine. In environmental studies, I’m interested in how researchers measure exposure and relate it to health outcomes.
-
-Outside the life sciences, I follow sports, finance and business. I’m drawn to questions about performance and risk, especially how to tell whether a change in a player’s stats or a company’s results is likely to last.
+- **Mathematics and statistics** — I enjoy probability, mathematical modeling and biostatistics. I’m especially interested in how study design and missing observations affect what we can conclude from clinical trials.
+- **Biology, genetics and medicine** — My interest in pathology centers on how genetic variation changes the way cells function and why the same disease can progress differently from one person to another. I also follow research on biomarkers and drug response.
+- **Environmental studies** — I’m curious about environmental toxicology and epidemiology, particularly how researchers measure chemical exposure and study its relationship to long-term health.
+- **Sports** — I like looking at player and team statistics to see how much of a change in performance might come from playing time, strength of schedule or natural variation.
+- **Finance and business** — I’m interested in market trends, risk and forecasting. I enjoy thinking about how to tell whether a company’s growth reflects seasonal demand or a lasting change in customer behavior.
