@@ -65,8 +65,8 @@ Through ORAU, I supported EPA scientists who needed to match chemical identifier
 
 ## Interests
 
-- **Mathematics and statistics** — I enjoy probability, mathematical modeling and biostatistics. I’m especially interested in how study design and missing observations affect what we can conclude from clinical trials.
-- **Biology, genetics and medicine** — My interest in pathology centers on how genetic variation changes the way cells function and why the same disease can progress differently from one person to another. I also follow research on biomarkers and drug response.
-- **Environmental studies** — I’m curious about environmental toxicology and epidemiology, particularly how researchers measure chemical exposure and study its relationship to long-term health.
-- **Sports** — I like looking at player and team statistics to see how much of a change in performance might come from playing time, strength of schedule or natural variation.
-- **Finance and business** — I’m interested in market trends, risk and forecasting. I enjoy thinking about how to tell whether a company’s growth reflects seasonal demand or a lasting change in customer behavior.
+I’m always up for a good sports debate, especially when someone says a player is having a breakout season. My first question is usually how much more playing time they’re getting. Then I want to know who they’ve been playing against.
+
+That curiosity is a big part of why I enjoy math and statistics. It follows me into business and finance, too. When a company has a great quarter, I like digging into whether customers are coming back or the holiday rush gave sales a boost.
+
+One question I keep coming back to from my Parkinson’s research is why two people with the same diagnosis can have such different experiences. That’s where my interests in biology, genetics and medicine come together. I’m also curious about the role our environment plays, especially how scientists trace the health effects of chemical exposures that happened years ago.
